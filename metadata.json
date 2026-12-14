@@ -1,0 +1,6 @@
+{
+  "name": "Smart CAPTCHA – AI-Powered Human Verification System",
+  "description": "Adaptive human verification platform combining behavioural telemetry, Random Forest risk scoring, dynamic multi-tier CAPTCHA challenges, and an admin analytics console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
